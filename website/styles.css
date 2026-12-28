@@ -1,0 +1,212 @@
+
+/* GreenGrid Energy - Website Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #263b32;
+    background-color: #ffffff;
+}
+
+/* Navigation */
+
+header {
+    background-color: #123d2b;
+    color: white;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #a8e6a3;
+}
+
+/* Hero section */
+
+.hero {
+    min-height: 480px;
+    background: linear-gradient(135deg, #123d2b, #287d4e);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.tagline {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #bce8b8;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #c4ed9e;
+    color: #123d2b;
+    padding: 13px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #ffffff;
+}
+
+/* General sections */
+
+.section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    color: #185b38;
+    margin-bottom: 25px;
+}
+
+.section p {
+    max-width: 800px;
+    margin: 12px auto;
+}
+
+/* Services */
+
+.services {
+    background-color: #f1f7f2;
+}
+
+.service-grid,
+.sustainability-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 35px auto 0;
+}
+
+.service-card {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 10px;
+    border-top: 4px solid #287d4e;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.service-card h3,
+.sustainability-grid h3 {
+    color: #185b38;
+    margin-bottom: 15px;
+}
+
+/* Sustainability */
+
+.sustainability-grid article {
+    padding: 25px;
+    background-color: #e7f3e8;
+    border-radius: 8px;
+}
+
+/* Contact */
+
+.contact {
+    background-color: #123d2b;
+    color: white;
+}
+
+.contact h2 {
+    color: #c4ed9e;
+}
+
+/* Footer */
+
+footer {
+    background-color: #0b291d;
+    color: #d3e5d8;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .service-grid,
+    .sustainability-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+}
