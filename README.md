@@ -118,10 +118,17 @@ and supports global content delivery.
 
 ## Project Status
 
-- Static website developed
-- Terraform infrastructure configuration written
-- Live AWS deployment pending
-- Cloud infrastructure testing pending
+- Static website development completed.
+- Terraform infrastructure configuration validated.
+- Nine AWS resources successfully deployed.
+- CloudFront website availability verified.
+- HTTPS redirection and caching verified.
+- Direct public access to Amazon S3 restricted.
+- Resource cleanup pending until assessment is completed.
+
+## Live Website
+
+https://d3mutza65r9u5x.cloudfront.net
 
 ## Author
 
